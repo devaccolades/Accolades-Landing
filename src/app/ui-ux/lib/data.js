@@ -36,9 +36,9 @@ export const WORK_SUBTITLE = "Website with React and Next.js";
 export const WORKS = [
     { name: "CIDBI", image: "cidbi.webp", href: "https://cidbi.com/" },
     { name: "Aurex Builders", image: "aurex.webp", href: "https://aurexbuilders.com/" },
-    { name: "ABE Education", image: "abe-education.webp", href: "https://abeedu.com/" },
-    { name: "ABE Services", image: "abe-services.webp", href: "https://www.abeservices.in/" },
-    { name: "Alpha Arc", image: "alpha-arc.webp", href: "https://alphaarc.in/" },
+    { name: "Abe Education", image: "abe-education.webp", href: "https://abeedu.com/" },
+    { name: "Abe Services", image: "abe-services.webp", href: "https://www.abeservices.in/" },
+    { name: "AlphaArc", image: "alpha-arc.webp", href: "https://alphaarc.in/" },
     { name: "Asha Education", image: "asha.webp", href: "https://www.asha.education/" },
     { name: "HERMES EV", image: "hermes.webp", href: "https://hermesev.com/" },
     { name: "HYBERMACH", image: "hybermach.webp", href: "https://hybermach.com/" },

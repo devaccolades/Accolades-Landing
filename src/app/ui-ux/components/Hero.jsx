@@ -1,4 +1,5 @@
 "use client";
+import { EnquiryButton } from "./EnquiryProvider";
 import { Fragment, useEffect, useRef } from "react";
 import { initHero } from "../lib/heroScroll";
 /** Headline: each character is its own span so it can be animated by scroll position. */
@@ -48,8 +49,8 @@ export default function Hero() {
           <h1 aria-label={H1}><Chars text={H1}/></h1>
           <p aria-label={P1}><Words text={P1}/></p>
           <div className="cta blk">
-            <a className="btn p" href="#contact">Get a Free UI/UX Consultation</a>
-            <a className="btn s" href="#contact">Discuss Your Project</a>
+            <EnquiryButton className="btn p">Get a Free UI/UX Consultation</EnquiryButton>
+            <EnquiryButton className="btn s">Discuss Your Project</EnquiryButton>
           </div>
         </div>
 

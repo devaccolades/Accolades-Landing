@@ -49,6 +49,7 @@ const Modal = ({ isOpen, onClose }) => {
             else delete updated[name];
             return updated;
         });
+        return error;
     };
 
 
@@ -106,8 +107,7 @@ const Modal = ({ isOpen, onClose }) => {
 
         fields.forEach((field) => {
             const value = form[field];
-            validate(field, value);
-            if (!value || value.trim() === "") {
+            if (validate(field, value)) {
                 hasError = true;
             }
         });
@@ -131,6 +131,8 @@ const Modal = ({ isOpen, onClose }) => {
 
                 {/* Close Button */}
                 <button
+                    type="button"
+                    aria-label="Close enquiry form"
                     onClick={onClose}
                     className="absolute right-4 top-4 z-10 w-7 h-7 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 hover:text-gray-900 transition-all duration-200 hover:rotate-90 cursor-pointer"
                 >

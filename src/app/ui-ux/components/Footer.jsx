@@ -1,3 +1,4 @@
+import { EnquiryButton } from "./EnquiryProvider";
 import Arrow from "./Arrow";
 import TextFx from "./TextFx";
 export default function Footer() {
@@ -10,7 +11,7 @@ export default function Footer() {
         <a href="https://wa.me/919048100233" target="_blank" rel="noopener">WhatsApp</a>.
       </p>
       <div className="ftb">
-        <a className="ob" href="tel:+919048100233">Book Your Free Consultation <Arrow /></a>
+        <EnquiryButton className="ob">Book Your Free Consultation <Arrow /></EnquiryButton>
         <a className="wa" href="https://wa.me/919048100233" target="_blank" rel="noopener">Message on WhatsApp</a>
       </div>
     </section>);

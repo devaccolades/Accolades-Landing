@@ -1,4 +1,5 @@
 "use client";
+import { EnquiryButton } from "./EnquiryProvider";
 import { useEffect, useRef } from "react";
 import Arrow from "./Arrow";
 import { SERVICES } from "../lib/data";
@@ -43,7 +44,7 @@ export default function Services() {
       </div>
       <div className="svc">
         <p>Not sure which service you need?<br />Tell us your goal.</p>
-        <a className="ob" href="#contact">Get a Free UI/UX Consultation <Arrow /></a>
+        <EnquiryButton className="ob">Get a Free UI/UX Consultation <Arrow /></EnquiryButton>
       </div>
     </section>);
 }

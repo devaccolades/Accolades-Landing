@@ -1,4 +1,5 @@
 "use client";
+import { EnquiryButton } from "./EnquiryProvider";
 import Arrow from "./Arrow";
 import TextFx from "./TextFx";
 import { useReveal } from "../hooks/useReveal";
@@ -45,7 +46,7 @@ export default function Build() {
           <ul>
             {WHY.map((w, i) => (<li key={i} style={{ "--d": `${500 + i * 120}ms` }}>{w}</li>))}
           </ul>
-          <a className="ob" href="#contact">Get a Free UI/UX Consultation <Arrow /></a>
+          <EnquiryButton className="ob">Get a Free UI/UX Consultation <Arrow /></EnquiryButton>
         </div>
       </div>
 

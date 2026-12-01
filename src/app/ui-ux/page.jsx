@@ -8,6 +8,7 @@ import Process from "./components/Process";
 import Build from "./components/Build";
 import Faq from "./components/Faq";
 import Footer from "./components/Footer";
+import EnquiryProvider from "./components/EnquiryProvider";
 
 export const metadata = {
   title: "UI/UX Design Agency in Kochi | Accolades Integrated",
@@ -16,6 +17,7 @@ export const metadata = {
 
 export default function UiUxPage() {
   return (
+    <EnquiryProvider>
     <main className="uiux-page">
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       <Loader />
@@ -28,5 +30,6 @@ export default function UiUxPage() {
       <Faq />
       <Footer />
     </main>
+    </EnquiryProvider>
   );
 }

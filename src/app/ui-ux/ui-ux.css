@@ -30,6 +30,7 @@ linear-gradient(0deg,rgba(5,8,6,.85) 0%,rgba(5,8,6,0) 45%),radial-gradient(120% 
 .uiux-page .w>span{display:inline-block;will-change:transform,opacity,filter}
 .uiux-page .sp{display:inline-block;width:.26em}
 .uiux-page .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:2.2rem}
+.uiux-page :where(button[data-enquiry]){appearance:none;border:0;background:transparent;font-family:inherit;line-height:inherit;cursor:pointer}
 .uiux-page .btn{font:600 1rem/1 var(--body);padding:1.05em 1.7em;border-radius:999px;text-decoration:none;display:inline-block;transition:transform .25s,background .25s,color .25s,border-color .25s}
 .uiux-page .btn.p{background:var(--amber);color:#1a1205}
 .uiux-page .btn.s{border:1.5px solid rgba(236,230,216,.45);color:var(--bone)}

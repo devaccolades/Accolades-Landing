@@ -1,4 +1,5 @@
 "use client";
+import { EnquiryButton } from "./EnquiryProvider";
 import { useEffect, useRef } from "react";
 import Arrow from "./Arrow";
 import { SHOWCASE_FRAMES, WORKS } from "../lib/data";
@@ -50,7 +51,7 @@ export default function Works() {
         <p className="who">POST EDU, Mumbai</p>
         <div className="cta2">
           <p>Want a site like these? Start<br />with a free consultation.</p>
-          <a className="tbtn" href="#contact">Discuss Your Projects <Arrow /></a>
+          <EnquiryButton className="tbtn">Discuss Your Projects <Arrow /></EnquiryButton>
         </div>
       </div>
     </section>);

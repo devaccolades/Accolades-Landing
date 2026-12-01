@@ -1,4 +1,5 @@
 "use client";
+import { EnquiryButton } from "./EnquiryProvider";
 import { Fragment, useEffect } from "react";
 import Arrow from "./Arrow";
 import TextFx from "./TextFx";
@@ -54,7 +55,7 @@ export default function Process() {
 
       <div className="cta2 hwc">
         <p>Ready for step one? We start<br />with a short call.</p>
-        <a className="tbtn" href="#contact">Book Free Consultation <Arrow /></a>
+        <EnquiryButton className="tbtn">Book Free Consultation <Arrow /></EnquiryButton>
       </div>
     </section>);
 }

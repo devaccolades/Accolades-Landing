@@ -1,4 +1,7 @@
 import HeroSection from "./HeroSection";
+import OverviewServices from "./OverviewServices";
+import WhyChoose from "./WhyChoose";
+import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
 
 export const metadata = {
   title: "Custom CRM Software Development in Kochi & Mumbai | Accolades Integrated",
@@ -8,8 +11,12 @@ export const metadata = {
 
 export default function CrmPage() {
   return (
+    <EnquiryProvider>
     <main className="bg-[#eeeef4]">
       <HeroSection />
+      <OverviewServices />
+      <WhyChoose />
     </main>
+    </EnquiryProvider>
   );
 }

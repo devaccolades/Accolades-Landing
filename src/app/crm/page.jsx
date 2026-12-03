@@ -1,6 +1,8 @@
 import HeroSection from "./HeroSection";
 import OverviewServices from "./OverviewServices";
 import WhyChoose from "./WhyChoose";
+import Industries from "./Industries";
+import Features from "./Features";
 import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
 
 export const metadata = {
@@ -16,6 +18,8 @@ export default function CrmPage() {
       <HeroSection />
       <OverviewServices />
       <WhyChoose />
+      <Industries />
+      <Features />
     </main>
     </EnquiryProvider>
   );

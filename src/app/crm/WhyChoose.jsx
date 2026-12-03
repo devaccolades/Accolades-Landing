@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { EnquiryButton } from "../ui-ux/components/EnquiryProvider";
 
 const reasons = [
   {
@@ -47,10 +46,10 @@ export default function WhyChoose() {
             and technology capabilities to create CRM solutions aligned with your
             operational requirements.
           </p>
-          <EnquiryButton className="mt-8 inline-flex min-h-12 cursor-pointer items-center justify-center gap-2.5 rounded-[10px] bg-[#ff6b3d] px-4 py-3 text-[14px] font-bold text-white transition-colors hover:bg-[#ed572a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:mt-[53px]">
+          <a href="https://wa.me/919048100233" target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex min-h-12 cursor-pointer items-center justify-center gap-2.5 rounded-[10px] bg-[#ff6b3d] px-4 py-3 text-[14px] font-bold text-white transition-colors hover:bg-[#ed572a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:mt-[53px]">
             Talk to Our CRM Development Team
             <Image src="/crm/arrow-up-right.svg" alt="" width={16} height={16} className="shrink-0" />
-          </EnquiryButton>
+          </a>
         </div>
 
         <ul className="m-0 list-none divide-y divide-white/15 p-0 font-almarai md:pt-3">

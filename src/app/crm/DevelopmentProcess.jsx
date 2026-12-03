@@ -49,6 +49,22 @@ export default function DevelopmentProcess() {
           stroke="white"
           strokeWidth="1"
           strokeDasharray="8 8"
+          className="motion-reduce:hidden"
+        >
+          <animate
+            attributeName="stroke-dashoffset"
+            from="0"
+            to="-32"
+            dur="1.2s"
+            repeatCount="indefinite"
+          />
+        </path>
+        <path
+          d="M -60 550 C 145 400 290 320 410 425 S 600 655 780 620 S 1040 520 1160 450"
+          stroke="white"
+          strokeWidth="1"
+          strokeDasharray="8 8"
+          className="hidden motion-reduce:block"
         />
       </svg>
 

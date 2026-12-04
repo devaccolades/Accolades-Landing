@@ -5,6 +5,7 @@ import Industries from "./Industries";
 import Features from "./Features";
 import Locations from "./Locations";
 import DevelopmentProcess from "./DevelopmentProcess";
+import FaqSection from "./FaqSection";
 import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
 
 export const metadata = {
@@ -24,6 +25,7 @@ export default function CrmPage() {
       <Features />
       <Locations />
       <DevelopmentProcess />
+      <FaqSection />
     </main>
     </EnquiryProvider>
   );

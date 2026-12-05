@@ -11,6 +11,7 @@ import ProjectEnquiry from "./ProjectEnquiry";
 import Header from "@/Layout/Header";
 import Footer from "@/Layout/Footer";
 import TextReveal from "./TextReveal";
+import UpdatedFooter from "@/Layout/UpdatedFooter";
 
 export const metadata = {
   title: "Digital Marketing Company in Mumbai | Accolades Integrated",
@@ -23,7 +24,7 @@ export default function MumbaiPage() {
       <Header />
     
       <div className="mumbai-page"><HeroSection /><DigitalMarketing /><SoftwareDevelopment /><ConnectedSystem /><WhyChooseUs /><BeyondTheBrief /><HowWeWork /><BrandsAndOffice /><FaqSection /><ProjectEnquiry /></div>
-      <Footer />
+      <UpdatedFooter />
       <TextReveal />
       </main>;
 }

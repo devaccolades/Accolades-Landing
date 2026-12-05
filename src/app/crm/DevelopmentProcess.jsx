@@ -29,7 +29,7 @@ export default function DevelopmentProcess() {
   return (
     <section
       aria-labelledby="crm-process-title"
-      className="relative isolate overflow-hidden bg-[#edeef5] bg-[radial-gradient(#d7d9e0_1px,transparent_1px)] bg-size-[20px_20px] text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]"
+      className="relative isolate overflow-hidden bg-[#edeef5] bg-[radial-gradient(#d7d9e0_1px,transparent_1px)] bg-size-[20px_20px] text-black font-mont"
     >
       <svg
         aria-hidden="true"
@@ -73,7 +73,7 @@ export default function DevelopmentProcess() {
           <h2 id="crm-process-title" className="max-w-[740px] text-[clamp(30px,3.34vw,48px)] leading-none font-normal tracking-[-0.02em]">
             Our Custom <span className="bg-[linear-gradient(90deg,#91b4f4_0%,#76d2c0_32%,#fe9966_62%,#f392df_88%,#face55_100%)] bg-clip-text text-transparent">CRM</span> Software Development Process
           </h2>
-          <p className="max-w-[520px] font-almarai text-[14px] leading-[1.65] tracking-[-0.02em] text-[#484848] lg:w-[34%] lg:shrink-0 lg:pt-1 lg:text-[16px]">
+          <p className="max-w-[520px] font-mont text-[14px] leading-[1.65] tracking-[-0.02em] text-[#484848] lg:w-[34%] lg:shrink-0 lg:pt-1 lg:text-[16px]">
             Our CRM development process focuses on understanding your requirements, building the right features and preparing the system for practical business use.
           </p>
         </div>
@@ -87,10 +87,10 @@ export default function DevelopmentProcess() {
               <span aria-hidden="true" className={`block text-[38px] leading-none font-normal transition-colors duration-300 group-hover:text-white motion-reduce:transition-none lg:text-[48px] ${step.numberClass}`}>
                 {index + 1}.
               </span>
-              <h3 className="mt-4 font-almarai text-[20px] leading-[1.1] font-bold tracking-[-0.03em] lg:text-[clamp(20px,1.67vw,24px)]">
+              <h3 className="mt-4 font-mont text-[20px] leading-[1.1] font-bold tracking-[-0.03em] lg:text-[clamp(20px,1.67vw,24px)]">
                 {step.title}
               </h3>
-              <p className="mt-3 font-almarai text-[14px] leading-[1.65] tracking-[-0.02em] lg:text-[16px]">
+              <p className="mt-3 font-mont text-[14px] leading-[1.65] tracking-[-0.02em] lg:text-[16px]">
                 {step.description}
               </p>
             </li>

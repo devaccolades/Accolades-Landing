@@ -65,7 +65,7 @@ export default function OverviewServices() {
   }
 
   return (
-    <div className="overflow-hidden bg-white text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]">
+    <div className="overflow-hidden bg-white text-black font-mont">
       <section aria-labelledby="crm-overview-title" className="bg-[#edeef5] bg-[radial-gradient(#d7d9e0_1px,transparent_1px)] bg-size-[20px_20px]">
         <div className="relative z-10 mx-auto grid max-w-[1440px] gap-7 px-6 pt-14 sm:px-[6.25%] md:grid-cols-[1.1fr_1fr] md:gap-[12%] md:pt-[88px]">
           <div>

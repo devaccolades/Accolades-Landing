@@ -32,7 +32,7 @@ export default function Industries() {
   return (
     <section
       aria-labelledby="crm-industries-title"
-      className="bg-[#edeef5] bg-[radial-gradient(#d7d9e0_1px,transparent_1px)] bg-size-[20px_20px] text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]"
+      className="bg-[#edeef5] bg-[radial-gradient(#d7d9e0_1px,transparent_1px)] bg-size-[20px_20px] text-black font-mont"
     >
       <div className="mx-auto max-w-[1440px] px-6 py-16 sm:px-[8%] lg:pt-[113px] lg:pb-[125px]">
         <div className="mx-auto max-w-[600px] text-center">
@@ -40,7 +40,7 @@ export default function Industries() {
             <span className="bg-[linear-gradient(90deg,#91b4f4_0%,#76d2c0_32%,#fe9966_62%,#f392df_88%,#face55_100%)] bg-clip-text text-transparent">CRM</span>{" "}
             Software Solutions for Different Industries
           </h2>
-          <p className="mx-auto mt-6 max-w-[574px] font-almarai text-[14px] leading-[1.56] tracking-[-0.02em] text-[#484848] lg:text-[16px]">
+          <p className="mx-auto mt-6 max-w-[574px] font-mont text-[14px] leading-[1.56] tracking-[-0.02em] text-[#484848] lg:text-[16px]">
             Customer relationships are important across industries, but the information and processes involved are rarely identical. Custom CRM software allows organisations to prioritise the functions relevant to their business.
           </p>
         </div>

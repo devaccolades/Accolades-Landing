@@ -5,7 +5,7 @@ export default function HeroSection() {
   return (
       <section
         aria-labelledby="crm-hero-title"
-        className="relative isolate w-full overflow-hidden bg-[#080b0c] bg-[url('/crm/bg.svg')] bg-cover bg-bottom bg-no-repeat text-white [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]"
+        className="relative isolate w-full overflow-hidden bg-[#080b0c] bg-[url('/crm/bg.svg')] bg-cover bg-bottom bg-no-repeat text-white font-mont"
       >
         <div className="mx-auto max-w-[1440px] pt-[120px] md:pt-[137px]">
           <div className="px-5 text-center sm:px-8">

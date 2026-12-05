@@ -31,7 +31,7 @@ export default function WhyChoose() {
   return (
     <section
       aria-labelledby="crm-why-choose-title"
-      className="bg-black text-white [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]"
+      className="bg-black text-white font-mont"
     >
       <div className="mx-auto grid max-w-[1440px] gap-12 px-6 py-14 sm:px-[8.25%] md:grid-cols-2 md:gap-[7%] md:py-20 lg:py-24">
         <div>
@@ -41,7 +41,7 @@ export default function WhyChoose() {
           >
             Why Choose Accolades Integrated for CRM Development?
           </h2>
-          <p className="mt-5 max-w-[480px] font-almarai text-[14px] leading-[1.56] tracking-[-0.02em] lg:text-[16px]">
+          <p className="mt-5 max-w-[480px] font-mont text-[14px] leading-[1.56] tracking-[-0.02em] lg:text-[16px]">
             Accolades Integrated combines business understanding, web development
             and technology capabilities to create CRM solutions aligned with your
             operational requirements.
@@ -52,7 +52,7 @@ export default function WhyChoose() {
           </a>
         </div>
 
-        <ul className="m-0 list-none divide-y divide-white/15 p-0 font-almarai md:pt-3">
+        <ul className="m-0 list-none divide-y divide-white/15 p-0 font-mont md:pt-3">
           {reasons.map((reason) => (
             <li key={reason.title} className="py-8 first:pt-0 last:pb-0">
               <div className="flex items-start gap-2.5">

@@ -9,6 +9,7 @@ import Build from "./components/Build";
 import Faq from "./components/Faq";
 import Footer from "./components/Footer";
 import EnquiryProvider from "./components/EnquiryProvider";
+import UpdatedFooter from "@/Layout/UpdatedFooter";
 
 export const metadata = {
   title: "UI/UX Design Agency in Kochi | Accolades Integrated",
@@ -30,6 +31,9 @@ export default function UiUxPage() {
       <Faq />
       <Footer />
     </main>
+    <div className="bg-white text-black">
+      <UpdatedFooter />
+    </div>
     </EnquiryProvider>
   );
 }

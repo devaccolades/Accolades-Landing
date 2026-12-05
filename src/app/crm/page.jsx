@@ -6,7 +6,9 @@ import Features from "./Features";
 import Locations from "./Locations";
 import DevelopmentProcess from "./DevelopmentProcess";
 import FaqSection from "./FaqSection";
+import ContactSection from "./ContactSection";
 import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
+import UpdatedFooter from "@/Layout/UpdatedFooter";
 
 export const metadata = {
   title: "Custom CRM Software Development in Kochi & Mumbai | Accolades Integrated",
@@ -26,6 +28,10 @@ export default function CrmPage() {
       <Locations />
       <DevelopmentProcess />
       <FaqSection />
+      <ContactSection />
+      <div className="bg-white">
+        <UpdatedFooter />
+      </div>
     </main>
     </EnquiryProvider>
   );

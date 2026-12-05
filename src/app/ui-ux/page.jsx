@@ -19,7 +19,7 @@ export const metadata = {
 export default function UiUxPage() {
   return (
     <EnquiryProvider>
-    <main className="uiux-page">
+    <main className="uiux-page font-mont">
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" />
       <Loader />
       <Hero />
@@ -31,7 +31,7 @@ export default function UiUxPage() {
       <Faq />
       <Footer />
     </main>
-    <div className="bg-white text-black">
+    <div className="bg-white text-black font-mont">
       <UpdatedFooter />
     </div>
     </EnquiryProvider>

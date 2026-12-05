@@ -56,7 +56,7 @@ function FeaturePreview({ feature }) {
           className="object-contain"
         />
       </div>
-      <figcaption className="mt-5 min-h-[3.12em] whitespace-pre-line font-almarai text-[14px] leading-[1.56] tracking-[-0.02em] lg:text-[16px]">
+      <figcaption className="mt-5 min-h-[3.12em] whitespace-pre-line font-mont text-[14px] leading-[1.56] tracking-[-0.02em] lg:text-[16px]">
         {feature.caption}
       </figcaption>
     </figure>
@@ -81,14 +81,14 @@ export default function Features() {
   }
 
   return (
-    <section aria-labelledby="crm-features-title" className="bg-white text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]">
+    <section aria-labelledby="crm-features-title" className="bg-white text-black font-mont">
       <div className="mx-auto max-w-[1440px] px-6 py-16 sm:px-[8.25%] lg:py-[104px]">
         <div className="mx-auto max-w-[750px] text-center">
           <h2 id="crm-features-title" className="text-[clamp(30px,3.34vw,48px)] leading-none font-normal tracking-[-0.02em]">
             <span className="bg-[linear-gradient(90deg,#91b4f4_0%,#76d2c0_32%,#fe9966_62%,#f392df_88%,#face55_100%)] bg-clip-text text-transparent">CRM</span>{" "}
             Features That Support Your Daily Operations
           </h2>
-          <p className="mx-auto mt-6 max-w-[718px] font-almarai text-[14px] leading-[1.56] tracking-[-0.02em] text-[#484848] lg:text-[16px]">
+          <p className="mx-auto mt-6 max-w-[718px] font-mont text-[14px] leading-[1.56] tracking-[-0.02em] text-[#484848] lg:text-[16px]">
             The value of a CRM depends on how well its features support everyday work. Accolades Integrated plans CRM functionality around business requirements rather than adding modules that teams may never use.
           </p>
         </div>
@@ -103,7 +103,7 @@ export default function Features() {
                   aria-expanded={activeIndex === index}
                   aria-controls={`crm-feature-mobile-panel-${feature.id}`}
                   onClick={() => setActiveIndex(index)}
-                  className="flex min-h-16 w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-almarai text-[17px] leading-[1.2] font-bold tracking-[-0.02em] hover:bg-[#fafafa] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#0c7379]"
+                  className="flex min-h-16 w-full cursor-pointer items-center justify-between gap-4 py-5 text-left font-mont text-[17px] leading-[1.2] font-bold tracking-[-0.02em] hover:bg-[#fafafa] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#0c7379]"
                 >
                   <span className={activeIndex === index ? "bg-[linear-gradient(90deg,#91b4f4_0%,#76d2c0_32%,#fe9966_62%,#f392df_88%,#face55_100%)] bg-clip-text text-transparent" : ""}>
                     {feature.title}
@@ -138,7 +138,7 @@ export default function Features() {
                 tabIndex={activeIndex === index ? 0 : -1}
                 onClick={() => setActiveIndex(index)}
                 onKeyDown={(event) => handleKeyDown(event, index)}
-                className="flex min-h-16 w-full cursor-pointer items-center justify-between gap-4 border-b border-[#ededed] py-5 text-left font-almarai text-[17px] leading-[1.2] font-bold tracking-[-0.02em] transition-colors last:border-b-0 hover:bg-[#fafafa] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#0c7379] lg:min-h-[83px] lg:py-7 lg:text-[24px]"
+                className="flex min-h-16 w-full cursor-pointer items-center justify-between gap-4 border-b border-[#ededed] py-5 text-left font-mont text-[17px] leading-[1.2] font-bold tracking-[-0.02em] transition-colors last:border-b-0 hover:bg-[#fafafa] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#0c7379] lg:min-h-[83px] lg:py-7 lg:text-[24px]"
               >
                 <span className={activeIndex === index ? "bg-[linear-gradient(90deg,#91b4f4_0%,#76d2c0_32%,#fe9966_62%,#f392df_88%,#face55_100%)] bg-clip-text text-transparent" : ""}>
                   {feature.title}

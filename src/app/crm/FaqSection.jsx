@@ -50,7 +50,7 @@ export default function FaqSection() {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <section aria-labelledby="crm-faq-heading" className="bg-[#f2f0e9] text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]">
+    <section aria-labelledby="crm-faq-heading" className="bg-[#f2f0e9] text-black font-mont">
       <div className="mx-auto grid max-w-[1440px] gap-9 px-6 py-16 sm:px-[8.25%] md:grid-cols-[0.8fr_1.4fr] md:gap-[10%] lg:py-20">
         <div>
           <p className="mb-6 text-[16px] lg:text-[20px]">
@@ -62,7 +62,7 @@ export default function FaqSection() {
           </h2>
         </div>
 
-        <div className="min-w-0 border-t border-[#e3e3df] font-almarai">
+        <div className="min-w-0 border-t border-[#e3e3df] font-mont">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (

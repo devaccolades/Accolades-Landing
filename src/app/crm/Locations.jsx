@@ -34,13 +34,13 @@ export default function Locations() {
   }
 
   return (
-    <section aria-labelledby="crm-locations-title" className="bg-white text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]">
+    <section aria-labelledby="crm-locations-title" className="bg-white text-black font-mont">
       <div className="mx-auto max-w-[1440px] px-6 py-16 sm:px-[8.25%] lg:py-20">
         <div className="mx-auto max-w-[850px] text-center">
           <h2 id="crm-locations-title" className="text-[clamp(30px,3.34vw,48px)] leading-none font-normal tracking-[-0.02em]">
             Custom <span className="bg-[linear-gradient(90deg,#91b4f4_0%,#76d2c0_32%,#fe9966_62%,#f392df_88%,#face55_100%)] bg-clip-text text-transparent">CRM</span> Software<br className="hidden sm:block" /> Development in Kochi and Mumbai
           </h2>
-          <p className="mx-auto mt-6 max-w-[730px] font-almarai text-[14px] leading-[1.56] tracking-[-0.02em] text-[#484848] lg:text-[16px]">
+          <p className="mx-auto mt-6 max-w-[730px] font-mont text-[14px] leading-[1.56] tracking-[-0.02em] text-[#484848] lg:text-[16px]">
             Accolades Integrated works with businesses across industries, combining digital marketing, web development and business technology services. Our presence in Kochi and Mumbai enables businesses in both markets to approach us for CRM development and related software requirements.
           </p>
         </div>
@@ -51,11 +51,11 @@ export default function Locations() {
             <div aria-hidden="true" className="absolute inset-0 -z-10 bg-black/55" />
             <div aria-live="polite" aria-atomic="true" className="w-full px-10 py-12 text-center lg:px-11">
               <h3 className="text-[26px] leading-[1.12] font-bold tracking-[-0.02em] lg:text-[32px]">CRM Software Company in {location.name}</h3>
-              <div className="mt-4 font-almarai text-[14px] leading-[1.6] tracking-[-0.02em] lg:text-[16px]">
+              <div className="mt-4 font-mont text-[14px] leading-[1.6] tracking-[-0.02em] lg:text-[16px]">
                 <p>{location.intro}</p>
                 <p>{location.description}</p>
               </div>
-              <EnquiryButton className="mt-5 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#ff6b35] px-4 py-3 font-almarai text-[12px] leading-snug font-bold transition-colors hover:bg-[#e95725] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:text-[14px]">
+              <EnquiryButton className="mt-5 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg bg-[#ff6b35] px-4 py-3 font-mont text-[12px] leading-snug font-bold transition-colors hover:bg-[#e95725] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white lg:text-[14px]">
                 {location.cta}<ArrowUpRight aria-hidden="true" className="size-4 shrink-0" />
               </EnquiryButton>
             </div>

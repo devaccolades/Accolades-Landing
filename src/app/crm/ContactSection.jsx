@@ -51,11 +51,11 @@ export default function ContactSection() {
   }
 
   return (
-    <section id="crm-contact" aria-labelledby="crm-contact-title" className="bg-white text-black [font-family:Helvetica_Neue,Helvetica,Arial,sans-serif]">
+    <section id="crm-contact" aria-labelledby="crm-contact-title" className="bg-white text-black font-mont">
       <div className="mx-auto grid max-w-[1440px] gap-12 px-6 pt-16 pb-8 sm:px-[8.25%] md:grid-cols-[0.9fr_1.1fr] md:gap-[8%] lg:pt-20 lg:pb-10">
         <div>
           <h2 id="crm-contact-title" className="text-[clamp(30px,3.34vw,48px)] leading-none font-normal tracking-[-0.025em]">Ready to Build a CRM Around Your Business?</h2>
-          <div className="mt-6 space-y-3 font-almarai text-[14px] leading-[1.65] tracking-[-0.02em]">
+          <div className="mt-6 space-y-3 font-mont text-[14px] leading-[1.65] tracking-[-0.02em]">
             <p>Your CRM should support the way your team works, not create another layer of administrative work.</p>
             <p>Whether you need a new CRM platform, better lead management or integration with existing business applications, Accolades Integrated can help you explore a solution suited to your requirements.</p>
             <p>Connect with our team in Kochi or Mumbai to discuss your business processes, essential features and development needs.</p>
@@ -75,7 +75,7 @@ export default function ContactSection() {
               </svg>
             )}
             <h3 className="mt-3 text-[22px] leading-tight font-bold tracking-[-0.02em]">{office.title}</h3>
-            <address className="mt-3 font-almarai text-[14px] leading-[1.65] tracking-[-0.02em] not-italic">
+            <address className="mt-3 font-mont text-[14px] leading-[1.65] tracking-[-0.02em] not-italic">
               Accolades Integrated Pvt. Ltd.<br />{office.address}
               <a href={`tel:${office.tel}`} className="mt-3 flex w-fit items-center gap-3 hover:text-[#0c777e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0c777e]">
                 <PhoneCall aria-hidden="true" className="size-4 shrink-0 text-[#0c777e]" />{office.phone}
@@ -83,15 +83,15 @@ export default function ContactSection() {
             </address>
           </div>
           <p className="mt-4 text-[18px]">Contact Through Mail</p>
-          <a href="mailto:mail@accoladesintegrated.com" className="mt-2 flex w-fit items-center gap-2 break-all font-almarai text-[14px] hover:text-[#0c777e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0c777e]">
+          <a href="mailto:mail@accoladesintegrated.com" className="mt-2 flex w-fit items-center gap-2 break-all font-mont text-[14px] hover:text-[#0c777e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0c777e]">
             <Mail aria-hidden="true" className="size-4 shrink-0 text-[#0c777e]" />mail@accoladesintegrated.com
           </a>
         </div>
 
         <div>
           <h3 className="text-[20px] leading-tight tracking-[-0.02em] lg:text-[24px]"><span aria-hidden="true" className="text-[#ffdf00]">✦</span> Let’s Discuss Your CRM Requirements</h3>
-          <p className="mt-3 font-almarai text-[14px]">Tell us what works and what needs help.</p>
-          <form onSubmit={handleSubmit} aria-busy={status.type === "loading"} className="mt-10 font-almarai md:mt-14">
+          <p className="mt-3 font-mont text-[14px]">Tell us what works and what needs help.</p>
+          <form onSubmit={handleSubmit} aria-busy={status.type === "loading"} className="mt-10 font-mont md:mt-14">
             <fieldset disabled={status.type === "loading"} className="grid min-w-0 gap-x-10 gap-y-8 disabled:opacity-60 sm:grid-cols-2 lg:gap-x-[60px] lg:gap-y-10">
               <legend className="sr-only">CRM consultation details</legend>
               <label htmlFor="crm-name" className="block text-[12px]">Name<span aria-hidden="true">*</span>

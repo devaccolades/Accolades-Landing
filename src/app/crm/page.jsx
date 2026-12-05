@@ -19,7 +19,7 @@ export const metadata = {
 export default function CrmPage() {
   return (
     <EnquiryProvider>
-    <main className="bg-[#eeeef4]">
+    <main className="bg-[#eeeef4] font-mont">
       <HeroSection />
       <OverviewServices />
       <WhyChoose />

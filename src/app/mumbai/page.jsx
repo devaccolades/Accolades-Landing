@@ -23,7 +23,18 @@ export default function MumbaiPage() {
   return <main className="font-mont">
       <Header />
     
-      <div className="mumbai-page"><HeroSection /><DigitalMarketing /><SoftwareDevelopment /><ConnectedSystem /><WhyChooseUs /><BeyondTheBrief /><HowWeWork /><BrandsAndOffice /><FaqSection /><ProjectEnquiry /></div>
+      <div className="mumbai-page">
+        <HeroSection />
+        <DigitalMarketing />
+        <SoftwareDevelopment />
+        <ConnectedSystem />
+        <WhyChooseUs />
+        <BeyondTheBrief />
+        <HowWeWork />
+        <BrandsAndOffice />
+        <FaqSection />
+        <ProjectEnquiry />
+      </div>
       <UpdatedFooter />
       <TextReveal />
       </main>;

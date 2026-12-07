@@ -1,5 +1,7 @@
 import HeroSection from "./HeroSection";
 import AboutSection from "./AboutSection";
+import ServicesSection from "./ServicesSection";
+import TechnologiesSection from "./TechnologiesSection";
 import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
 
 export const metadata = {
@@ -13,6 +15,8 @@ export default function MobileAppPage() {
       <main className="font-mont">
         <HeroSection />
         <AboutSection />
+        <ServicesSection />
+        <TechnologiesSection />
       </main>
     </EnquiryProvider>
   );

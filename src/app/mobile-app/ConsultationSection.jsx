@@ -6,7 +6,7 @@ export default function ConsultationSection() {
   return (
     <section aria-labelledby="mobile-app-consultation-title" className="relative isolate overflow-hidden bg-[#063e42] font-mont text-white">
       <div className="relative z-10 mx-auto max-w-[1440px] px-6 pt-14 sm:px-[4.2%] md:py-16 lg:py-20">
-        <div className="max-w-[600px] md:w-[44%]">
+        <div data-scroll-reveal className="max-w-[600px] md:w-[44%]">
           <span className="inline-block rounded-full border border-white/15 bg-white/15 px-3 py-1 text-[10px] font-medium leading-tight text-[#c2e6e9] lg:text-[12px]">let’s talk</span>
           <h2 id="mobile-app-consultation-title" className="mt-5 text-[clamp(32px,4vw,54px)] leading-[1.08] font-normal tracking-[-0.045em]">
             Have an App Idea? Let’s Turn It into a Practical Digital Solution.

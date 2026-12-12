@@ -36,7 +36,7 @@ export default function WhyChooseSection() {
   return (
     <section aria-labelledby="mobile-app-why-title" className="bg-white font-mont text-[#182326]">
       <div className="mx-auto grid max-w-[1440px] gap-9 px-6 py-14 sm:px-[4.2%] lg:grid-cols-[0.78fr_1fr] lg:gap-[4%] lg:py-20">
-        <div className="min-w-0">
+        <div data-scroll-reveal className="min-w-0">
           <span className="inline-block rounded-full bg-[#e2f0f2] px-3 py-1 text-[10px] font-medium leading-tight text-[#007b89] lg:text-[12px]">why accolades</span>
           <h2 id="mobile-app-why-title" className="mt-5 max-w-[510px] text-[clamp(32px,4.2vw,60px)] leading-[1.05] font-normal tracking-[-0.045em]">
             Why Choose <span className="block text-[#007b89]">Accolades Integrated?</span>
@@ -57,7 +57,7 @@ export default function WhyChooseSection() {
 
         <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:gap-4">
           {reasons.map(({ title, description, icon: Icon, background, iconColor }) => (
-            <li key={title} className={`rounded-[24px] p-6 lg:p-7 ${background}`}>
+            <li data-scroll-reveal key={title} className={`rounded-[24px] p-6 lg:p-7 ${background}`}>
               <span className={`flex size-10 items-center justify-center rounded-[13px] bg-white shadow-[0_5px_12px_rgba(15,65,70,0.05)] ${iconColor}`}>
                 <Icon aria-hidden="true" className="size-[18px]" strokeWidth={1.8} />
               </span>

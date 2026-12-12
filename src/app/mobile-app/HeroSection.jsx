@@ -16,7 +16,7 @@ export default function HeroSection() {
       className="relative isolate overflow-hidden bg-[#0b666c] bg-[radial-gradient(ellipse_at_top_left,#19b3c7_0%,#10858e_37%,#0b656b_67%,#032d31_100%)] font-mont text-white"
     >
       <div className="mx-auto grid max-w-[1440px] items-center gap-8 px-6 pt-[132px] pb-8 sm:px-[5.2%] md:grid-cols-[1fr_1fr] md:gap-4 md:pt-[150px] md:pb-10 lg:gap-8">
-        <div className="relative z-10">
+        <div data-scroll-reveal className="relative z-10">
           <p className="text-[11px] font-medium tracking-[0.06em] text-[#a4e0e8] lg:text-[13px]">Digital . Creative . Web</p>
           <h1 id="mobile-app-hero-title" className="mt-4 text-[clamp(36px,4.7vw,68px)] leading-[1.02] font-normal tracking-[-0.045em]">
             Mobile App<br />Development<br />Company
@@ -37,7 +37,7 @@ export default function HeroSection() {
           </div>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[680px]">
+        <div data-scroll-reveal="image" className="relative mx-auto w-full max-w-[680px]">
           <Image
             src="/mobile-app/hero.png"
             alt="Three mobile app screens showing shopping, premium care bookings and delivery tracking"

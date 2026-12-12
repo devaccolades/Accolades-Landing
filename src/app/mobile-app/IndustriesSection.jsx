@@ -77,7 +77,7 @@ export default function IndustriesSection() {
   return (
     <section aria-labelledby="mobile-app-industries-title" className="overflow-hidden bg-[#e8eeef] font-mont text-[#182326]">
       <div className="mx-auto max-w-[1440px] py-14 lg:py-20">
-        <div className="px-6 sm:px-[4.2%]">
+        <div data-scroll-reveal className="px-6 sm:px-[4.2%]">
           <span className="inline-block rounded-full bg-[#e2f0f2] px-3 py-1 text-[10px] font-medium leading-tight text-[#007b89] lg:text-[12px]">industries</span>
           <div className="mt-4 grid items-center gap-5 md:grid-cols-2 md:gap-10">
             <h2 id="mobile-app-industries-title" className="max-w-[650px] text-[clamp(30px,4vw,54px)] leading-[1.08] font-normal tracking-[-0.045em]">
@@ -99,7 +99,7 @@ export default function IndustriesSection() {
           className="scrollbar-hidden mt-8 flex snap-x snap-mandatory scroll-px-6 list-none gap-3 overflow-x-auto overscroll-x-contain px-6 py-1 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#007b89] sm:scroll-px-[4.2%] sm:px-[4.2%] lg:mt-12 lg:gap-4"
         >
           {industries.map((industry) => (
-            <li key={industry.title} className="flex min-w-0 shrink-0 basis-[82%] snap-start flex-col overflow-hidden rounded-[20px] bg-white sm:basis-[42%] md:basis-[29%]">
+            <li data-scroll-reveal key={industry.title} className="flex min-w-0 shrink-0 basis-[82%] snap-start flex-col overflow-hidden rounded-[20px] bg-white sm:basis-[42%] md:basis-[29%]">
               <Image src={industry.image} alt={industry.alt} width={1200} height={1240} sizes="(max-width: 639px) 80vw, (max-width: 767px) 42vw, (max-width: 1440px) 29vw, 400px" className="h-auto w-full" />
               <div className="flex-1 p-5 lg:p-6">
                 <h3 className="text-[17px] leading-[1.3] font-semibold tracking-[-0.035em] lg:text-[21px]">{industry.title}</h3>

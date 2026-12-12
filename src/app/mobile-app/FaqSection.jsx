@@ -53,7 +53,7 @@ export default function FaqSection() {
   return (
     <section aria-labelledby="mobile-app-faq-title" className="bg-[#E2F0F1] font-mont text-[#182326]">
       <div className="mx-auto grid max-w-[1440px] items-start gap-8 px-6 py-14 sm:px-[4.2%] md:grid-cols-[0.8fr_1.2fr] md:gap-[5%] lg:py-20">
-        <div className="min-w-0">
+        <div data-scroll-reveal className="min-w-0">
           <span className="inline-block rounded-full bg-[#e2f0f2] px-3 py-1 text-[10px] font-medium leading-tight text-[#007b89] lg:text-[12px]">faq</span>
           <h2 id="mobile-app-faq-title" className="mt-4 text-[clamp(30px,3.6vw,48px)] leading-[1.08] font-normal tracking-[-0.045em]">
             Frequently Asked<br /><span className="text-[#007b89]">Questions</span>
@@ -73,7 +73,7 @@ export default function FaqSection() {
             const isOpen = openIndex === index;
 
             return (
-              <div key={faq.question} className={`rounded-[16px] shadow-[0_1px_5px_rgba(12,119,126,0.07)] transition-colors duration-200 motion-reduce:transition-none ${isOpen ? "bg-transparent" : "bg-white"}`}>
+              <div data-scroll-reveal key={faq.question} className={`rounded-[16px] shadow-[0_1px_5px_rgba(12,119,126,0.07)] transition-colors duration-200 motion-reduce:transition-none ${isOpen ? "bg-transparent" : "bg-white"}`}>
                 <h3>
                   <button
                     type="button"

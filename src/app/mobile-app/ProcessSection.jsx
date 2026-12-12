@@ -27,7 +27,7 @@ export default function ProcessSection() {
   return (
     <section aria-labelledby="mobile-app-process-title" className="bg-[#e8eeef] font-mont text-[#182326]">
       <div className="mx-auto max-w-[1440px] pt-14 pb-14 lg:pt-20 lg:pb-20">
-        <div className="px-6 sm:px-[4.2%]">
+        <div data-scroll-reveal className="px-6 sm:px-[4.2%]">
           <span className="inline-block rounded-full bg-[#e2f0f2] px-3 py-1 text-[10px] font-medium leading-tight text-[#007b89] lg:text-[12px]">process</span>
           <h2 id="mobile-app-process-title" className="mt-4 text-[clamp(30px,4vw,54px)] leading-[1.08] font-normal tracking-[-0.045em]">
             Our Mobile App Development <span className="text-[#007b89]">Process</span>
@@ -35,6 +35,7 @@ export default function ProcessSection() {
         </div>
 
         <Image
+          data-scroll-reveal="image"
           src="/mobile-app/process.webp"
           alt="Three mobile screens showing the progression from wireframe to interactive prototype to finished app"
           width={2560}
@@ -45,7 +46,7 @@ export default function ProcessSection() {
 
         <ol className="mx-6 mt-8 list-none divide-y divide-[#dce6e8] border-t border-[#dce6e8] p-0 sm:mx-[4.2%] lg:mt-12">
           {steps.map((step, index) => (
-            <li key={step.title} className="group grid grid-cols-[56px_1fr] items-start gap-x-5 gap-y-2 py-6 sm:grid-cols-[0.34fr_1fr_1fr] sm:items-center sm:gap-x-8 lg:py-8">
+            <li data-scroll-reveal key={step.title} className="group grid grid-cols-[56px_1fr] items-start gap-x-5 gap-y-2 py-6 sm:grid-cols-[0.34fr_1fr_1fr] sm:items-center sm:gap-x-8 lg:py-8">
               <span aria-hidden="true" className="row-span-2 text-[48px] leading-none font-normal tracking-[-0.07em] text-[#cbdfe3] transition-colors duration-200 group-hover:text-[#15abc0] motion-reduce:transition-none sm:row-span-1 sm:text-[64px] lg:text-[88px]">
                 {String(index + 1).padStart(2, "0")}
               </span>

@@ -8,7 +8,9 @@ import ProcessSection from "./ProcessSection";
 import LocationsSection from "./LocationsSection";
 import ConsultationSection from "./ConsultationSection";
 import FaqSection from "./FaqSection";
+import ScrollAnimations from "./ScrollAnimations";
 import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
+import UpdatedFooter from "@/Layout/UpdatedFooter";
 
 export const metadata = {
   title: "Mobile App Development Company | Accolades Integrated",
@@ -18,7 +20,7 @@ export const metadata = {
 export default function MobileAppPage() {
   return (
     <EnquiryProvider>
-      <main className="font-mont">
+      <ScrollAnimations>
         <HeroSection />
         <AboutSection />
         <ServicesSection />
@@ -29,7 +31,8 @@ export default function MobileAppPage() {
         <LocationsSection />
         <ConsultationSection />
         <FaqSection />
-      </main>
+        <UpdatedFooter />
+      </ScrollAnimations>
     </EnquiryProvider>
   );
 }

@@ -39,7 +39,7 @@ export default function ServicesSection() {
     <section aria-labelledby="mobile-app-services-title" className="bg-white font-mont text-[#182326]">
       <div className="mx-auto max-w-[1440px] px-6 pt-4 pb-14 sm:px-[4.2%] lg:pt-6 lg:pb-20">
         <span className="inline-block rounded-full bg-[#e2f0f2] px-3 py-1 text-[10px] font-medium leading-tight text-[#007b89] lg:text-[12px]">services</span>
-        <div className="mt-4 grid items-end gap-5 md:grid-cols-2 md:gap-10">
+        <div data-scroll-reveal className="mt-4 grid items-end gap-5 md:grid-cols-2 md:gap-10">
           <h2 id="mobile-app-services-title" className="max-w-[650px] text-[clamp(30px,4vw,54px)] leading-[1.08] font-normal tracking-[-0.045em]">
             Our Mobile App<br className="hidden sm:block" /> Development <span className="text-[#007b89]">Services</span>
           </h2>
@@ -50,7 +50,7 @@ export default function ServicesSection() {
 
         <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-6 lg:mt-12 lg:gap-4">
           {services.map((service, index) => (
-            <article key={service.title} className={`flex min-w-0 flex-col overflow-hidden rounded-[20px] ${index < 2 ? "sm:col-span-3" : "sm:col-span-2"} ${service.dark ? "bg-[#063d43] text-white" : "bg-[#e8eeef]"}`}>
+            <article data-scroll-reveal key={service.title} className={`flex min-w-0 flex-col overflow-hidden rounded-[20px] ${index < 2 ? "sm:col-span-3" : "sm:col-span-2"} ${service.dark ? "bg-[#063d43] text-white" : "bg-[#e8eeef]"}`}>
               <Image
                 src={service.image}
                 alt={service.alt}

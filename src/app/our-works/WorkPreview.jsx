@@ -12,7 +12,8 @@ export default function WorkPreview({ selection, onClose }) {
   const animation = useRef(null);
   const opened = useRef(false);
   const [index, setIndex] = useState(selection.index);
-  const work = works[index];
+  const items = selection.items || works;
+  const work = items[index];
 
   const animateIn = useCallback(() => {
     const element = image.current;
@@ -68,7 +69,7 @@ export default function WorkPreview({ selection, onClose }) {
     if (closing.current) return;
     animation.current?.cancel();
     opened.current = true;
-    setIndex((current) => (current + direction + works.length) % works.length);
+    setIndex((current) => (current + direction + items.length) % items.length);
   }
 
   const buttonClass = "absolute z-10 flex size-11 cursor-pointer items-center justify-center rounded-full bg-[#141414]/85 text-white transition-colors hover:bg-[#0c7379] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0c7379]";
@@ -76,7 +77,7 @@ export default function WorkPreview({ selection, onClose }) {
   return createPortal(
     <dialog
       ref={dialog}
-      aria-label="Graphic design work preview"
+      aria-label="Work preview"
       onCancel={(event) => { event.preventDefault(); close(); }}
       onKeyDown={(event) => {
         if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
@@ -92,7 +93,7 @@ export default function WorkPreview({ selection, onClose }) {
       <button type="button" aria-label="Close preview" onClick={close} className={`${buttonClass} top-5 right-5`} autoFocus><X className="size-5" /></button>
       <button type="button" aria-label="Previous artwork" onClick={() => step(-1)} className={`${buttonClass} top-1/2 left-3 -translate-y-1/2 md:left-[3vw]`}><ArrowLeft className="size-5" /></button>
       <button type="button" aria-label="Next artwork" onClick={() => step(1)} className={`${buttonClass} top-1/2 right-3 -translate-y-1/2 md:right-[3vw]`}><ArrowRight className="size-5" /></button>
-      <p aria-live="polite" className="pointer-events-none absolute inset-x-0 bottom-5 text-center text-[13px] text-[#62615e]">{index + 1} of {works.length}</p>
+      <p aria-live="polite" className="pointer-events-none absolute inset-x-0 bottom-5 text-center text-[13px] text-[#62615e]">{index + 1} of {items.length}</p>
     </dialog>,
     document.body,
   );

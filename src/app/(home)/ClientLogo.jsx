@@ -250,44 +250,10 @@
 
 import Image from "next/image";
 import LogoLoop from "@/components/LogoLoop";
+import { clientLogos as imageLogos } from "./clientLogos";
 
 const ClientLogo = () => {
-  const imageLogos = [
-    { src: "/home/logos/logo (18).svg", alt: "Company 18" },
-    { src: "/home/logos/logo (1).svg", alt: "Company 1" },
-    { src: "/home/logos/logo (2).svg", alt: "Company 2" },
-    { src: "/home/logos/logo (4).svg", alt: "Company 4" },
-    { src: "/home/logos/logo (10).svg", alt: "Company 10" },
-    { src: "/home/logos/logo (6).svg", alt: "Company 6" },
-    { src: "/home/logos/logo (7).svg", alt: "Company 7" },
-    { src: "/home/logos/logo (9).svg", alt: "Company 9" },
-    { src: "/home/logos/logo (15).svg", alt: "Company 15" },
-    { src: "/home/logos/logo (19).svg", alt: "Company 19" },
-    { src: "/home/logos/asa.svg", alt: "ASA" },
-    { src: "/home/logos/logo (13).svg", alt: "Company 13" },
-    { src: "/home/logos/logo (14).svg", alt: "Company 14" },
-    { src: "/home/logos/logo (16).svg", alt: "Company 16" },
-    { src: "/home/logos/logo (17).svg", alt: "Company 17" },
-    { src: "/home/logos/logo (20).svg", alt: "Company 20" },
-    { src: "/home/logos/logo (21).svg", alt: "Company 21" },
-    { src: "/home/logos/logo 1.png", alt: "Company 22" },
-    { src: "/home/logos/nesto.svg", alt: "Nesto" },
-    { src: "/home/logos/silk.png", alt: "Silk" },
-    { src: "/home/logos/cureg.svg", alt: "Cureg" },
-    { src: "/home/logos/recru.svg", alt: "Recru" },
-    { src: "/home/logos/skyline.svg", alt: "Skyline" },
-    { src: "/home/logos/tyr.svg", alt: "TYR" },
-    { src: "/home/logos/vvo-kl.svg", alt: "VVO" },
-    { src: "/home/logos/radis.svg", alt: "Radis" },
-    { src: "/home/logos/au.svg", alt: "AU" },
-    { src: "/home/logos/bm.svg", alt: "BM" },
-    { src: "/home/logos/paris.svg", alt: "Paris" },
-    { src: "/home/logos/svo.svg", alt: "SVO" },
-    { src: "/home/logos/manapuram.svg", alt: "Manappuram" },
-    { src: "/home/logos/friday.svg", alt: "Friday" },
-    { src: "/home/logos/nandilat.svg", alt: "Nandilath" },
-    { src: "/home/logos/smit.svg", alt: "SMET" },
-  ];
+
 
   return (
     <section className="w-full py-10">

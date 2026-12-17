@@ -2,7 +2,7 @@ import WorksExperience from "./WorksExperience";
 
 export const metadata = {
   title: "Our Works | Accolades Integrated",
-  description: "Explore posters, campaigns, social creatives and brand identities from Accolades Integrated's graphic design studio in Kochi and Mumbai.",
+  description: "Explore posters, campaigns, brand identities, packaging, website projects and digital marketing case studies from Accolades Integrated in Kochi and Mumbai.",
 };
 
 export default function OurWorksPage() {

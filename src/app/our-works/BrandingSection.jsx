@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { Pause, Play } from "lucide-react";
 import { brandingWorks } from "./brandingWorks";
 
 export default function BrandingSection({ onOpenPreview, previewOpen }) {
@@ -16,12 +15,11 @@ export default function BrandingSection({ onOpenPreview, previewOpen }) {
   const [entered, setEntered] = useState(false);
   const [hovering, setHovering] = useState(false);
   const [focused, setFocused] = useState(false);
-  const [paused, setPaused] = useState(false);
   const [reduced, setReduced] = useState(true);
   const [hidden, setHidden] = useState(false);
   const current = brandingWorks[active];
   const artwork = brandingWorks[displayed];
-  const canPlay = inView && !hovering && !focused && !paused && !previewOpen && !reduced && !hidden;
+  const canPlay = inView && !hovering && !focused && !previewOpen && !reduced && !hidden;
 
   useEffect(() => {
     const preference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -155,9 +153,6 @@ export default function BrandingSection({ onOpenPreview, previewOpen }) {
             </ol>
             <div className="mt-auto flex flex-wrap items-center justify-between gap-4 pt-5">
               <p className="max-w-[34ch] text-[13px] leading-relaxed text-[#6d665c]">Hover or tap a project to see it, click the stage to view it full size.</p>
-              <button type="button" aria-pressed={paused} onClick={() => setPaused(!paused)} className="inline-flex min-h-10 cursor-pointer items-center gap-2 rounded-full border border-[#1e1914]/15 px-3 text-[11px] text-[#6d665c] hover:text-[#0c7379] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c7379]">
-                {paused ? <Play aria-hidden="true" className="size-3" /> : <Pause aria-hidden="true" className="size-3" />}{paused ? "Play projects" : "Pause projects"}
-              </button>
             </div>
           </div>
         </div>

@@ -10,12 +10,20 @@ import { createWorksMotion } from "./reelMotion";
 import WorkPreview from "./WorkPreview";
 import BrandingSection from "./BrandingSection";
 import { brandingWorks } from "./brandingWorks";
+import WebsiteSection from "./WebsiteSection";
+import { websiteWorks } from "./websiteWorks";
+import CaseStudiesSection from "./CaseStudiesSection";
+import { caseStudies } from "./caseStudies";
+import ClientsSection from "./ClientsSection";
+import ProjectCta from "./ProjectCta";
 
-const upcomingCategories = [
+const categories = [
+  { id: "graphics", label: "Graphics & social", count: works.length },
+  { id: "branding", label: "Branding & packaging", count: brandingWorks.length },
   { label: "Video production", count: 5 },
-  { label: "Websites", count: 7 },
-  { label: "Case studies", count: 4 },
-  { label: "Clients" },
+  { id: "web", label: "Websites", count: websiteWorks.length },
+  { id: "cases", label: "Case studies", count: caseStudies.length },
+  { id: "clients", label: "Clients" },
 ];
 
 export default function WorksExperience() {
@@ -37,7 +45,7 @@ export default function WorksExperience() {
         if (entry.isIntersecting) setActiveCategory(entry.target.id);
       });
     }, { rootMargin: "-35% 0px -50% 0px" });
-    ["graphics", "branding"].forEach((id) => observer.observe(document.getElementById(id)));
+    ["graphics", "branding", "web", "cases", "clients"].forEach((id) => observer.observe(document.getElementById(id)));
     return () => observer.disconnect();
   }, []);
 
@@ -146,15 +154,11 @@ export default function WorksExperience() {
       <nav aria-label="Work categories" className="sticky top-[74px] z-40 border-y border-black/10 bg-[#f7f7f5] md:top-[110px]">
         <div aria-hidden="true" className={`pointer-events-none absolute inset-x-0 bottom-full h-[75px] bg-[#f7f7f5] transition-opacity duration-200 motion-reduce:transition-none md:h-[111px] ${categoriesPinned ? "opacity-100" : "opacity-0"}`} />
         <div className="scrollbar-hidden mx-auto flex max-w-[1512px] items-center gap-2 overflow-x-auto overscroll-x-contain px-[max(5vw,16px)] py-3">
-          {[
-            { id: "graphics", label: "Graphics & social", count: works.length },
-            { id: "branding", label: "Branding & packaging", count: brandingWorks.length },
-          ].map(({ id, label, count }) => (
-            <a key={id} href={`#${id}`} onClick={(event) => scrollToSection(event, id)} aria-current={activeCategory === id ? "location" : undefined} className={`inline-flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-full border px-5 text-[14px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c7379] lg:text-[16px] ${activeCategory === id ? "border-[#0c7379] bg-[#0c7379] text-white" : "border-black/10 text-[#62615e] hover:text-[#111]"}`}>
-              {label} <span className="text-[12px] opacity-75 lg:text-[14px]">{count}</span>
+          {categories.map(({ id, label, count }) => id ? (
+            <a key={label} href={`#${id}`} onClick={(event) => scrollToSection(event, id)} aria-current={activeCategory === id ? "location" : undefined} className={`inline-flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-full border px-5 text-[14px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0c7379] lg:text-[16px] ${activeCategory === id ? "border-[#0c7379] bg-[#0c7379] text-white" : "border-black/10 text-[#62615e] hover:text-[#111]"}`}>
+              {label}{count !== undefined && <span className="text-[12px] opacity-75 lg:text-[14px]">{count}</span>}
             </a>
-          ))}
-          {upcomingCategories.map(({ label, count }) => (
+          ) : (
             <button key={label} type="button" disabled title="This section will be added next" className="inline-flex h-11 shrink-0 cursor-default items-center gap-2 whitespace-nowrap rounded-full border border-black/10 bg-transparent px-5 text-[14px] text-[#62615e] lg:text-[16px]">
               {label}{count !== undefined && <span className="text-[12px] opacity-70 lg:text-[14px]">{count}</span>}
             </button>
@@ -196,6 +200,10 @@ export default function WorksExperience() {
         </div>
       </section>
       <BrandingSection onOpenPreview={openPreview} previewOpen={Boolean(selection)} />
+      <WebsiteSection previewOpen={Boolean(selection)} />
+      <CaseStudiesSection />
+      <ClientsSection previewOpen={Boolean(selection)} />
+      <ProjectCta />
       {selection && <WorkPreview selection={selection} onClose={() => {
         setSelection(null);
         controls.current.previewOpen = false;

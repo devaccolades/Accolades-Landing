@@ -25,7 +25,7 @@ export const serviceGroups = [
       entry("Creative", "/services/creative", "Our full creative studio, under one roof", "words", ["Idea", "Design", "Craft", "Campaign"]),
       entry("Graphics & Motion", "/services/creative/graphics-motion", "Social creatives, ads, explainers and 2D animation", "motion"),
       entry("Branding & Packaging", "/services/creative/branding-packaging", "Logos, identities, packs and brand guidelines", "brand"),
-      entry("Video Production", "/video-production", "Corporate films, reels, testimonials and ad films", "film"),
+      entry("Video Production", "/services/creative/video-productions", "Corporate films, reels, testimonials and ad films", "film"),
     ],
   },
   {
@@ -33,6 +33,9 @@ export const serviceGroups = [
       entry("Web Development", "/services/web-development", "Fast, responsive websites built to convert", "words", websiteNames),
       entry("Fullstack Development", "/services/web-development/fullstack-development", "React, Next.js and Python platforms", "words", ["React", "Next.js", "Python", "APIs & portals"]),
       entry("ERP Software", "/custom-erp-software-development", "Custom ERP built around your process", "words", ["Inventory", "Billing", "HR", "Reports", "Built for you"]),
+      entry("CRM Development", "/crm", "Custom CRM software built around your business", "words", ["Leads", "Customers", "Sales pipelines", "Workflows", "Reports"]),
+      entry("UI/UX Design", "/ui-ux", "Intuitive digital experiences for websites and applications", "words", ["Research", "Wireframes", "Prototypes", "Interface design"]),
+      entry("Mobile App Development", "/mobile-app", "Mobile applications for Android, iOS and cross-platform experiences", "words", ["Android", "iOS", "Flutter", "React Native"]),
       entry("WordPress Development", "/services/web-development/wordpress", "Custom themes, plugins and content workflows", "words", websiteNames),
       entry("Ecommerce Solutions", "/services/web-development/ecommerce", "Stores with checkout, inventory and shipping", "words", ["Catalogue", "Checkout", "Payments", "Shipping"]),
     ],

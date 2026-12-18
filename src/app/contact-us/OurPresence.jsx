@@ -4,14 +4,6 @@ import { motion } from "framer-motion";
 import "swiper/css";
 
 export default function OurPresence() {
-  const locations = [
-    "Kochi (HQ)",
-    "Calicut",
-    "Trivandrum",
-    "Bengaluru",
-    "Mumbai",
-  ];
-
   const containerVariants = {
     hidden: { opacity: 0, y: 50 },
     visible: {
@@ -55,8 +47,8 @@ export default function OurPresence() {
           >
             We operate globally and have strong local presence across India as a
             leading digital marketing company. We’re strategically positioned to
-            meet diverse client needs worldwide with headquarters at Kochi,
-            branches at Trivandrum, Calicut, Mumbai, and Bengaluru.
+            meet diverse client needs worldwide with our headquarters in Kochi
+            and our office and development center in Mumbai.
           </motion.p>
         </motion.div>
       </motion.section>

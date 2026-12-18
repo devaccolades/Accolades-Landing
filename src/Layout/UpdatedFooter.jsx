@@ -96,6 +96,9 @@ const quickLinks = [
       { label: "Web Development", href: "/services/web-development" },
       { label: "Fullstack Web Development", href: "/services/web-development/fullstack-development" },
       { label: "ERP Software Development", href: "/custom-erp-software-development" },
+      { label: "CRM Development", href: "/crm" },
+      { label: "UI/UX Design", href: "/ui-ux" },
+      { label: "Mobile App Development", href: "/mobile-app" },
       { label: "Wordpress Development", href: "/services/web-development/wordpress" },
       { label: "Ecommerce Solutions", href: "/services/web-development/ecommerce" },
       
@@ -177,7 +180,7 @@ const UpdatedFooter = () => {
               <div className="hidden md:block flex-1 h-px bg-[#D9D9D9]" />
 
               <div className="flex flex-wrap justify-center gap-1 md:gap-3">
-                {["Kochi", "Calicut", "Trivandrum", "Bengaluru", "Mumbai"].map(
+                {["Kochi", "Mumbai"].map(
                   (city) => (
                     <span
                       key={city}

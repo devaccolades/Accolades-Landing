@@ -1,6 +1,6 @@
 "use client"
 import React from 'react'
-import Navbar from './Navbar'
+import NewNavbar from '@/Layout/NewNavbar'
 import { usePathname } from 'next/navigation'
 
 function LayoutWrapper({children}) {
@@ -9,7 +9,7 @@ function LayoutWrapper({children}) {
     const hideNavbar = hiddenNavbarRoutes.includes(pathName);
   return (
     <div>
-        {!hideNavbar && <Navbar />}
+        {!hideNavbar && <NewNavbar />}
        {children}
     </div>
   )

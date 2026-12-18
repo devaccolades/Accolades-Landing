@@ -27,28 +27,6 @@ export default function LocationDetailCard({ }) {
       phoneNumbers: ["+91 90726 19925",],
       mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4715.425278398671!2d72.83962167599567!3d19.17707724879009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7fc5db51bbf%3A0xd85e9d4ba277c50a!2sAccolades%20Integrated%20Pvt%20Ltd!5e1!3m2!1sen!2sin!4v1755942289816!5m2!1sen!2sin",
     },
-    Calicut: {
-      locationName: "Calicut",
-      address: "Accolades Integrated Pvt Ltd Akkai Tower | 59/3785, 2nd Floor | Tali Cross Road | Calicut – 673002",
-      email: "mail@accoladesintegrated.com",
-      phoneNumbers: ["+91 9947847237",],
-      mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4896.582642652338!2d75.7880639!3d11.2474385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65932cf91c009%3A0xf48916f4d304f205!2sACCOLADES%20Integrated%20Pvt.Ltd!5e1!3m2!1sen!2sin!4v1755941788946!5m2!1sen!2sin",
-    },
-    Trivandrum: {
-      locationName: "Trivandrum",
-      address: "Accolades Integrated Pvt Ltd 3B, Unity Towers | Chempakassery Nagar Ln | Chempakassery Nagar | opp. M. G.College | Kesavadasapuram | Thiruvananthapuram | Kerala – 695004",
-      email: "tvm@accoladesmedia.co.in",
-      phoneNumbers:["+91 90726 19922", "+91 87143 04849"],
-      mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4937.219307159822!2d76.9370049758851!3d8.531830496571333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05b9e8fdcff475%3A0xb4441a3938936e66!2sACCOLADES%20Integrated%20Pvt.Ltd!5e1!3m2!1sen!2sin!4v1755941930862!5m2!1sen!2sin",
-    },
-    Bengaluru: {
-      locationName: "Bengaluru",
-      address: "Accolades Integrated Pvt Ltd | 5th Floor| ITPL Main Road | Garudachan Palaya | Mahadevapura | Bengaluru – 560 048",
-      email: "mail@accoladesintegrated.com",
-      phoneNumbers: ["+91 90726 19922", "+91 87143 04849"],
-      mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d608.0760816731475!2d77.69714717924873!3d12.995034665068514!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae110acc03a14f%3A0x90ddf5a37aa1c34a!2s048%2C%20560%2C%20ITPL%20Main%20Rd%2C%20Mahadevapura%20Layout%2C%20RHB%20Colony%2C%20Mahadevapura%2C%20Bengaluru%2C%20Karnataka%20560048!5e1!3m2!1sen!2sin!4v1755942211445!5m2!1sen!2sin",
-    },
-
   };
 
   // Get the data for the currently active location
@@ -69,14 +47,7 @@ export default function LocationDetailCard({ }) {
   };
 
   // Array of location names for the buttons
-  const locations = [
-    "Kochi (HQ)",
-    "Mumbai",
-    "Calicut",
-    "Trivandrum",
-    "Bengaluru",
-    
-  ];
+  const locations = Object.keys(locationData);
 
   // Animation variants for each item
   const itemVariants = {
@@ -93,7 +64,7 @@ export default function LocationDetailCard({ }) {
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
             variants={containerVariants}
-            className="flex flex-wrap justify-center md:justify-between gap-4 text-[18px] md:text-[24px]"
+            className="flex flex-wrap justify-center gap-4 text-[18px] md:text-[24px]"
           >
             {locations.map((loc) => (
               <motion.button

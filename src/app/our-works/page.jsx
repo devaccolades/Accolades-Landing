@@ -1,4 +1,6 @@
 import WorksExperience from "./WorksExperience";
+import EnquiryProvider from "../ui-ux/components/EnquiryProvider";
+import UpdatedFooter from "@/Layout/UpdatedFooter";
 
 export const metadata = {
   title: "Our Works | Accolades Integrated",
@@ -6,5 +8,12 @@ export const metadata = {
 };
 
 export default function OurWorksPage() {
-  return <WorksExperience />;
+  return (
+    <EnquiryProvider>
+      <div className="bg-[#f7f7f5] font-mont">
+        <WorksExperience />
+        <UpdatedFooter />
+      </div>
+    </EnquiryProvider>
+  );
 }

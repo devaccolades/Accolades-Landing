@@ -16,11 +16,13 @@ import CaseStudiesSection from "./CaseStudiesSection";
 import { caseStudies } from "./caseStudies";
 import ClientsSection from "./ClientsSection";
 import ProjectCta from "./ProjectCta";
+import VideoSection from "./VideoSection";
+import { videoWorks } from "./videoWorks";
 
 const categories = [
   { id: "graphics", label: "Graphics & social", count: works.length },
   { id: "branding", label: "Branding & packaging", count: brandingWorks.length },
-  { label: "Video production", count: 5 },
+  { id: "video", label: "Video production", count: videoWorks.length },
   { id: "web", label: "Websites", count: websiteWorks.length },
   { id: "cases", label: "Case studies", count: caseStudies.length },
   { id: "clients", label: "Clients" },
@@ -45,7 +47,7 @@ export default function WorksExperience() {
         if (entry.isIntersecting) setActiveCategory(entry.target.id);
       });
     }, { rootMargin: "-35% 0px -50% 0px" });
-    ["graphics", "branding", "web", "cases", "clients"].forEach((id) => observer.observe(document.getElementById(id)));
+    ["graphics", "branding", "video", "web", "cases", "clients"].forEach((id) => observer.observe(document.getElementById(id)));
     return () => observer.disconnect();
   }, []);
 
@@ -200,6 +202,7 @@ export default function WorksExperience() {
         </div>
       </section>
       <BrandingSection onOpenPreview={openPreview} previewOpen={Boolean(selection)} />
+      <VideoSection previewOpen={Boolean(selection)} />
       <WebsiteSection previewOpen={Boolean(selection)} />
       <CaseStudiesSection />
       <ClientsSection previewOpen={Boolean(selection)} />

@@ -552,7 +552,7 @@ const Testimonials = () => {
   const [selectedTestimonial, setSelectedTestimonial] = useState(null);
 
   return (
-    <section className="w-[90%] mx-auto md:w-[100%]  ">
+    <section id="testimonials" className="w-[90%] mx-auto md:w-[100%] scroll-mt-28">
       <div className=" text-center font-mont space-y-2 md:space-y-0 py-4">
         {/* <h3 className="font-normal text-[22px]  md:text-[32px] lg:text-[36px] text-[#3F3F3F] leading-[100%] md:leading-snug">
           What Our Customers Say

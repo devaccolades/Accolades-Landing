@@ -1,5 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<!--    Core pages    -->
 <url>
 <loc>https://www.accoladesintegrated.com/</loc>
 <changefreq>weekly</changefreq>
@@ -20,13 +20,13 @@
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
-<!--    Services hub    -->
+<!--     Services hub     -->
 <url>
 <loc>https://www.accoladesintegrated.com/services</loc>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 </url>
-<!--    Digital Marketing    -->
+<!--     Digital Marketing     -->
 <url>
 <loc>https://www.accoladesintegrated.com/services/digital-marketing</loc>
 <changefreq>monthly</changefreq>
@@ -57,7 +57,7 @@
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
-<!--    Creative    -->
+<!--     Creative     -->
 <url>
 <loc>https://www.accoladesintegrated.com/services/creative</loc>
 <changefreq>monthly</changefreq>
@@ -78,7 +78,7 @@
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
-<!--    Web Development    -->
+<!--     Web Development     -->
 <url>
 <loc>https://www.accoladesintegrated.com/services/web-development</loc>
 <changefreq>monthly</changefreq>
@@ -99,7 +99,7 @@
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
-<!--    Landing pages    -->
+<!--     Landing pages     -->
 <url>
 <loc>https://www.accoladesintegrated.com/custom-erp-software-development</loc>
 <changefreq>monthly</changefreq>
@@ -135,18 +135,30 @@
 <changefreq>yearly</changefreq>
 <priority>0.5</priority>
 </url>
-<!--    Portfolio    -->
+<!--     Portfolio     -->
 <url>
 <loc>https://www.accoladesintegrated.com/case-studies</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
-<!--    Blog    -->
+<!--     Blog     -->
 <url>
 <loc>https://www.accoladesintegrated.com/blogs</loc>
-<lastmod>2026-11-12</lastmod>
+<lastmod>2026-12-18</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.accoladesintegrated.com/blogs/rebranding-without-losing-recognition-how-established-businesses-can-evolve-their-identity</loc>
+<lastmod>2026-12-18</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.accoladesintegrated.com/blogs/no-website-enquiries-9-ways-to-improve-web-development-company</loc>
+<lastmod>2026-12-18</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
 </url>
 <url>
 <loc>https://www.accoladesintegrated.com/blogs/digital-marketing-company-7-signs-you-need-expert-help-in-kochi-mumbai</loc>

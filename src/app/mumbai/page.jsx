@@ -21,7 +21,7 @@ export const metadata = {
 
 export default function MumbaiPage() {
   return <main className="font-mont">
-      <Header />
+      {/* <Header /> */}
     
       <div className="mumbai-page">
         <HeroSection />

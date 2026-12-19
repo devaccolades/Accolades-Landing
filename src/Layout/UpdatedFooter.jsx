@@ -181,7 +181,15 @@ const UpdatedFooter = () => {
 
               <div className="flex flex-wrap justify-center gap-1 md:gap-3">
                 {["Kochi", "Mumbai"].map(
-                  (city) => (
+                  (city) => city === "Mumbai" ? (
+                    <Link
+                      key={city}
+                      href="/mumbai"
+                      className="px-2 md:px-3 py-1 md:py-2 rounded-full border border-[#D9D9D9] bg-white text-black font-bold text-[13px] md:text-[14px] lg:text-[16px] hover:text-[#0C7479] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0C7479]"
+                    >
+                      {city}
+                    </Link>
+                  ) : (
                     <span
                       key={city}
                       className="px-2 md:px-3 py-1 md:py-2 rounded-full border border-[#D9D9D9] bg-white text-black font-bold text-[13px] md:text-[14px] lg:text-[16px] "

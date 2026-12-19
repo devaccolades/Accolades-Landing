@@ -139,7 +139,7 @@ export default function NewNavbar() {
         {mainLinks.map((item) => {
           const selected = active === (item.panel || item.href);
           const shared = { className: `${styles.mainLink} ${selected ? styles.active : ""}`, onPointerEnter: (event) => hoverItem(event, item) };
-          return item.panel ? <button {...shared} key={item.panel} type="button" ref={(element) => { triggers.current[item.panel] = element; }}
+          return item.panel ? <button key={item.panel} {...shared} type="button" ref={(element) => { triggers.current[item.panel] = element; }}
             id={`new-nav-trigger-${item.panel}`} aria-expanded={panel === item.panel} aria-controls={`new-nav-${item.panel}`}
             onClick={() => { if (panel === item.panel) closePanel(); else openPanel(item.panel); }}
             onKeyDown={(event) => {
@@ -148,7 +148,7 @@ export default function NewNavbar() {
               focusFrame.current = requestAnimationFrame(() => nav.current?.querySelector(`#new-nav-${item.panel} a`)?.focus());
             }}>
             {item.title}<ChevronDown size={13} aria-hidden="true" />
-          </button> : <Link {...shared} key={item.href} href={item.href} aria-current={selected ? "page" : undefined} onClick={closePanel}>{item.title}</Link>;
+          </button> : <Link key={item.href} {...shared} href={item.href} aria-current={selected ? "page" : undefined} onClick={closePanel}>{item.title}</Link>;
         })}
       </div>
       <div className={styles.actions}>
